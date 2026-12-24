@@ -1,0 +1,20 @@
+name: Something's broken
+description: Tell us what went wrong
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you got. Screenshots help a lot.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Your PC or virtual machine
+      placeholder: "Ryzen 5 5600, RTX 3060, 16 GB, or VMware on Windows 11"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Glass version
+      description: It's in Settings, under About
+      placeholder: "12.1"

@@ -1,0 +1,24 @@
+Glass 12 terms
+Copyright (c) 2026 Ace (github.com/acerives). All rights reserved, except as said below.
+
+You may
+- download, install and use Glass 12 for free, at home or at work;
+- share unmodified copies of the official ISO, for free, with a link to https://github.com/acerives/glass-12;
+- show it in videos, reviews, screenshots and streams.
+
+You may not, unless Ace agrees in writing
+- release Glass 12, or something made from it, under another name or as your own work;
+- use the Glass 12 name, logo, wallpapers, icons, sounds or other artwork in another product;
+- sell Glass 12 or copies of it.
+
+Parts with their own licenses
+Glass 12 is built on other people's free software: the Linux kernel, Arch Linux, KDE, Qt, Wine and many
+more. Each keeps its own license, and nothing above limits the rights those licenses give you.
+The liquid glass effect builds on KDE's KWin and is licensed under the GNU General Public License,
+version 2 or later. Its source is on every PC with Glass 12, in /usr/share/glass/effect.
+Any other part of Glass 12 that has to be under the GPL because of the software it builds on is under it too.
+To get the source of a part under the GPL, open an issue at https://github.com/acerives/glass-12/issues.
+
+No warranty
+Glass 12 comes as it is, without any warranty. Back up your files before you install it. As far as the law
+allows, nobody who made it is responsible for lost data or other damage.
