@@ -9,9 +9,7 @@
 A fast, good-looking desktop that feels like home if you're coming from Windows 11.<br>
 Built on Arch Linux. You never have to touch a terminal.
 
-### The download is almost here
-
-The first public version is going through its last install test. The link will appear right here.
+### [Download Glass 12](https://github.com/acerives/glass-12/releases/latest)
 
 </div>
 
@@ -35,6 +33,28 @@ The first public version is going through its last install test. The link will a
 <td width="50%"><img src="docs/light.jpg" alt="Files in light mode"></td>
 </tr>
 </table>
+
+## Download
+
+**The easy way, on Windows:** get [`Get-Glass-12.cmd`](https://github.com/acerives/glass-12/releases/latest/download/Get-Glass-12.cmd) and double-click it. It downloads everything, puts it together and checks it for you. Windows may warn you because the file is new and not signed: choose **More info**, then **Run anyway**. You can open it in Notepad first to see exactly what it does.
+
+<details>
+<summary><b>By hand, or on Mac and Linux</b></summary>
+
+GitHub only takes files under 2 GB, so the ISO comes in two halves. Download both from the [latest release](https://github.com/acerives/glass-12/releases/latest) into one folder, then join them:
+
+Windows (Command Prompt):
+```
+copy /b Glass-12.iso.001 + Glass-12.iso.002 Glass-12.iso
+```
+Mac and Linux:
+```
+cat Glass-12.iso.001 Glass-12.iso.002 > Glass-12.iso
+sha256sum -c Glass-12.iso.sha256
+```
+7-Zip can do it too: right-click `Glass-12.iso.001` and choose **Extract here**.
+
+</details>
 
 ## Try it
 
